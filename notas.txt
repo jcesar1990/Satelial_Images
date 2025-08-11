@@ -1,0 +1,9 @@
+El siguiente proyecto se apoya de las imagenes satelitales que provee la API de Google Earth Engine.
+    Para lo cual se requiere de las siguientes librerias.
+pip install earthengine-api
+pip install requests
+pip install numpy
+pip install matplotlib
+pip install pillow
+pip install fiona
+pip install shapely
